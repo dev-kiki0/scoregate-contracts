@@ -862,3 +862,6 @@ Contributions are welcome. ScoreGate is an open-source public good built for the
 
 <!-- handsoff-issue-574 -->
 - #574: Bound replay memory independently of NDJSON file length
+
+<!-- handsoff-issue-575 -->
+- #575: Reject unrepresentable asset symbols before replay host allocation
