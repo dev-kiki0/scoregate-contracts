@@ -856,3 +856,6 @@ Contributions are welcome. ScoreGate is an open-source public good built for the
 
 <!-- handsoff-issue-572 -->
 - #572: Record a snapshot input digest in replay evidence
+
+<!-- handsoff-issue-573 -->
+- #573: Report the actual replay contract configuration in evidence bundles
